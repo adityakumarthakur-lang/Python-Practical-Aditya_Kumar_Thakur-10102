@@ -1,0 +1,16 @@
+===== LOG ANALYSIS REPORT =====
+Total lines     : 25
+Total words     : 137
+Total characters: 1116
+
+Severity counts:
+  INFO    : 7
+  WARNING : 8
+  ERROR   : 10
+
+Top 5 words:
+  request     : 6
+  processed   : 6
+  usage       : 4
+  service     : 4
+  started     : 4

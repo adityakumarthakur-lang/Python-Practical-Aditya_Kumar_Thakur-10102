@@ -1,0 +1,25 @@
+2026-12-18 10:00:08 ERROR Disk usage high
+2026-12-18 10:01:16 INFO Service started
+2026-12-18 10:02:48 WARNING Service started
+2026-12-18 10:03:41 WARNING Request processed
+2026-12-18 10:04:06 WARNING User login successful
+2026-12-18 10:05:57 WARNING File uploaded
+2026-12-18 10:06:38 INFO Service started
+2026-12-18 10:07:17 ERROR Request processed
+2026-12-18 10:08:37 INFO Timeout while calling API
+2026-12-18 10:09:01 INFO User login successful
+2026-12-18 10:10:41 ERROR User login successful
+2026-12-18 10:11:56 WARNING Request processed
+2026-12-18 10:12:27 ERROR User login successful
+2026-12-18 10:13:33 INFO Service started
+2026-12-18 10:14:31 ERROR Request processed
+2026-12-18 10:15:22 INFO Request processed
+2026-12-18 10:16:48 WARNING Cache cleared
+2026-12-18 10:17:59 INFO File uploaded
+2026-12-18 10:18:53 ERROR Disk usage high
+2026-12-18 10:19:11 ERROR Cache cleared
+2026-12-18 10:20:07 ERROR Timeout while calling API
+2026-12-18 10:21:57 ERROR Memory usage warning
+2026-12-18 10:22:59 WARNING Memory usage warning
+2026-12-18 10:23:53 ERROR Request processed
+2026-12-18 10:24:19 WARNING Payment failed
